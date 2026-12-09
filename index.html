@@ -324,14 +324,14 @@
                     </p>
                 </div>
 
-                <form id="waitlistForm">
+                <form id="waitlistForm" action="https://app.support-manager.co.uk/waitlist" method="get">
                     <div class="flex flex-col sm:flex-row items-stretch justify-center gap-3 mb-3">
                         <div class="flex-1">
                             <label for="nameInput" class="sr-only">Your name</label>
                             <input
                                 type="text"
                                 id="nameInput"
-                                name="FNAME"
+                                name="name"
                                 placeholder="Your name"
                                 required
                                 aria-required="true"
@@ -343,7 +343,7 @@
                             <input
                                 type="email"
                                 id="emailInput"
-                                name="EMAIL"
+                                name="email"
                                 placeholder="Your email address"
                                 required
                                 aria-required="true"
@@ -362,15 +362,6 @@
             </div>
         </div>
 
-        <script>
-            document.getElementById('waitlistForm').addEventListener('submit', function (event) {
-                event.preventDefault();
-                const name = document.getElementById('nameInput').value;
-                const email = document.getElementById('emailInput').value;
-                const mailchimpUrl = "https://support-manager.us8.list-manage.com/subscribe?u=888d2f58db3b68c8c7c1edba7&id=74049d9509";
-                window.location.href = `${mailchimpUrl}&NAME=${encodeURIComponent(name)}&EMAIL=${encodeURIComponent(email)}`;
-            });
-        </script>
     </section>
 
 </main>
